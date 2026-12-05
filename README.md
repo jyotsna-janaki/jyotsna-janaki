@@ -1,16 +1,36 @@
-## Hi there 👋
+Hi, I'm Jyotsna Janaki! 👋
 
-<!--
-**jyotsna-janaki/jyotsna-janaki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | B.Tech Computer Science Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👩‍💻 About Me
+- 🎓 B.Tech Computer Science and Engineering student.
+- 📊 Interested in Data Analytics and Data Visualization.
+- 💻 Learning Python, SQL and Microsoft Excel.
+- 🌱 Continuously improving my technical and analytical skills.
+- 🎯 Aspiring to build a career as a Data Analyst.
+
+🛠️ Technical Skills
+- Programming: C, Python
+- Database: SQL
+- Data Analysis: Microsoft Excel
+- Tools: VS Code, Git
+
+🎓 Education
+- B.Tech CSE – Srinivasa Ramanujan Institute of Technology
+- CGPA: 9.21
+
+📜 Certifications
+- Infosys Springboard
+- EduSkills Cohort Courses
+- NPTEL – Computer Networks
+- NPTEL – Problem Solving Through Programming in C
+
+🚀 Projects
+Coming Soon! Working on building data analytics projects.
+
+🤝 Connect With Me
+- Email: jyotsnajanaki07@gmail.com
+
+Thanks for visiting my profile!
